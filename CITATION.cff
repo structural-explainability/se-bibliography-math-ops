@@ -1,0 +1,65 @@
+# ============================================================
+# CITATION.cff (How to cite this project)
+# ============================================================
+# USAGE: See https://citation-file-format.github.io/ for details.
+# check with:
+# uvx cffconvert --validate
+
+cff-version: "1.2.0"
+type: software
+message: "If you use this work, please cite it using the metadata in this file (CITATION.cff)."
+
+title: "Structural Explainability: Mathematical Operations Bibliography"
+version: "0.1.0"
+date-released: "2026-12-05"
+
+authors:
+  - family-names: Case
+    given-names: Denise M.
+    orcid: "https://orcid.org/0000-0001-6165-7389"
+    affiliation: "Northwest Missouri State University, School of Computer Science and Information Systems, Maryville, MO, USA"
+
+repository-code: "https://github.com/structural-explainability/se-bibliography-math-ops"
+url: "https://github.com/structural-explainability/se-bibliography-math-ops"
+license: MIT
+
+abstract: >
+  A curated, machine-readable bibliography supporting the
+  Structural Explainability investigation of mathematical
+  operations, their decomposition, correspondence, composition
+  and reuse across domains. The collection includes
+  historical and contemporary scholarship on mathematical
+  abstraction, reasoning, knowledge organization, scholarly
+  provenance, formal verification and mathematical discovery.
+  Particular attention is given to the relationships between
+  independently developed mathematical techniques and their
+  potential for cross-domain reuse and recomposition.
+  The bibliography supports scholarly research, education,
+  computational analysis and interactive literature exploration.
+  Community-contributed references are maintained separately
+  from the curated collection. The resource emphasizes
+  understanding and adopting existing contributions.
+
+keywords:
+  - structural-explainability
+  - mathematical-operations
+  - mathematical-knowledge
+  - mathematical-abstraction
+  - mathematical-reasoning
+  - mathematical-decomposition
+  - mathematical-composition
+  - mathematical-discovery
+  - proof-planning
+  - analogical-reasoning
+  - cross-domain-transfer
+  - knowledge-representation
+  - knowledge-organization
+  - scholarly-provenance
+  - fine-grained-citation
+  - formal-verification
+  - ai-assisted-mathematics
+  - bibliography
+  - bibtex
+  - bibliometrics
+  - literature-exploration
+  - data-visualization

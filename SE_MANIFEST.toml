@@ -1,0 +1,70 @@
+# ============================================================
+# SE_MANIFEST.toml (Repository Declaration)
+# ============================================================
+
+schema = "se-manifest-schema"
+schema_version = "0.6.0"
+schema_url = "https://raw.githubusercontent.com/structural-explainability/se-manifest-schema/main/manifest-schema.toml"
+
+[meta]
+framework = "Structural Explainability"
+framework_url = "https://github.com/structural-explainability"
+purpose = "Declares this repository's role in the Structural Explainability ecosystem."
+
+[repository]
+organization = "structural-explainability"
+name = "se-bibliography-math-ops"
+class = "bibliography"
+kind = "math-ops"
+status = "active"
+since = "2026"
+summary = "Curated scholarly bibliography supporting the investigation, organization, exploration and cross-domain reuse of mathematical knowledge and operations."
+
+[layer]
+space = "research"
+role = "bibliography"
+
+[depends]
+required = []
+optional = []
+
+[provides]
+artifacts = [
+    "README.md",
+    "references-contributed.md",
+    "references-curated.bib",
+    "references-keywords.md",
+]
+
+[scope]
+includes = [
+    "curated historical and contemporary mathematical literature",
+    "mathematical abstraction and reasoning",
+    "mathematical decomposition, composition and recombination",
+    "analogical reasoning and cross-domain transfer",
+    "mathematical knowledge organization and representation",
+    "fine-grained scholarly attribution and provenance",
+    "automated mathematical discovery and formal verification",
+    "human- and AI-assisted mathematical research",
+    "bibliographic metadata, keywords and annotations",
+    "independently attributable community contributions",
+    "computational literature exploration and visualization",
+    "machine-readable bibliographic data for independent reuse",
+]
+
+excludes = [
+    "comprehensive coverage of mathematical literature",
+    "canonical definitions of fundamental mathematical operations",
+    "authoritative mathematical classifications or taxonomies",
+    "mathematical theory development and proof verification",
+    "scientific experimental commitments and finalized run records",
+    "automatic inclusion of community-contributed references",
+    "claims of mathematical originality based solely on literature organization",
+]
+
+[citation]
+cff = "CITATION.cff"
+preferred = "CITATION.cff"
+
+[traceability]
+identifier_map = "none"
