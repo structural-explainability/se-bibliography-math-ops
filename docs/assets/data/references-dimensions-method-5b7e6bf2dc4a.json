@@ -1,0 +1,16 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "76ec7a3668b4b7df3facf6429b88806aa90a11e1eb510095fefb552754b0e0ca",
+    "commit": null
+  },
+  "counts": {
+    "method:ai-assisted-discovery": 5,
+    "method:formal-verification": 5,
+    "method:proof-planning": 4,
+    "method:analogical-reasoning": 3,
+    "method:automated-discovery": 3,
+    "method:automated-theorem-proving": 2,
+    "method:visual-analytics": 1
+  }
+}

@@ -1,0 +1,117 @@
+# ============================================================
+# .github/workflows/deploy-bibliography-view.yml
+# ============================================================
+# Updated: 2026-12-05
+#
+# WHAT: Generate an independently owned bibliography view.
+# WHY: Keep analytical capabilities independently executable.
+#
+# REQ: Generation MUST NOT modify the source bibliography.
+# REQ: Generation MUST NOT deploy directly to GitHub Pages.
+# REQ: Generated artifacts MUST identify their source corpus.
+# ============================================================
+
+name: Generate Bibliography View
+
+on:
+  workflow_call:
+    inputs:
+      view:
+        description: Analytical view to generate
+        type: string
+        required: true
+      package-spec:
+        description: Analytical package source
+        type: string
+        default: se-bibliography==0.2.0
+
+  workflow_dispatch:
+    inputs:
+      view:
+        description: Analytical view to generate
+        type: choice
+        required: true
+        default: summary
+        options:
+          - summary
+          - sections
+          - timeline
+          - authors
+          - keywords
+          - dimensions
+          - networks
+          - export
+          - networks-topic
+          - networks-domain-method
+          - networks-repeated
+      package-spec:
+        description: Analytical package source
+        type: string
+        default: se-bibliography==0.2.0
+
+permissions:
+  contents: read
+
+env:
+  PYTHONUNBUFFERED: "1"
+  PYTHONIOENCODING: "utf-8"
+  PUBLIC_BASE_URL: https://structural-explainability.github.io/se-bibliography-math-ops/
+
+jobs:
+  generate:
+    name: Generate ${{ inputs.view }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repository code
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@36300bab3f61b84e19f32b6bd26b7897f3c7e951 # v10.4.2
+        with:
+          enable-cache: true
+
+      - name: Generate analytical view
+        shell: bash
+        env:
+          PACKAGE_SPEC: ${{ inputs.package-spec }}
+          VIEW: ${{ inputs.view }}
+        run: |
+          set -euo pipefail
+
+          case "$VIEW" in
+            summary|sections|timeline|authors|keywords|dimensions|networks|export)
+              args=("$VIEW")
+              ;;
+            networks-topic)
+              args=(networks --prefix topic)
+              ;;
+            networks-domain-method)
+              args=(networks --cross-prefix domain method)
+              ;;
+            networks-repeated)
+              args=(networks --min-cooccurrence 2)
+              ;;
+            *)
+              echo "Unsupported analytical view: $VIEW"
+              exit 1
+              ;;
+          esac
+
+          uvx --python 3.15 \
+            --from "$PACKAGE_SPEC" \
+            se-bibliography "${args[@]}" \
+            --input references-curated.bib \
+            --output-dir generated/view \
+            --public-base-url "$PUBLIC_BASE_URL" \
+            --commit "$GITHUB_SHA"
+
+      - name: Upload analytical artifacts
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        with:
+          name: bibliography-${{ inputs.view }}
+          path: generated/view/
+          if-no-files-found: error

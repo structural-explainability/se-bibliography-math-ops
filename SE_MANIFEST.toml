@@ -25,13 +25,15 @@ space = "research"
 role = "bibliography"
 
 [depends]
-required = []
+required = [
+    { repository = "structural-explainability/se-bibliography", kind = "tooling", version = ">=0.2.0", reason = "Bibliography analysis and visualization." },
+]
 optional = []
 
 [provides]
 artifacts = [
     "README.md",
-    "references-contributed.md",
+    "references-contributed.bib",
     "references-curated.bib",
     "references-keywords.md",
 ]

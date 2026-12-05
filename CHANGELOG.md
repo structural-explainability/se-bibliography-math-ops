@@ -18,8 +18,30 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 ### Added
 
 - Initial research vision, purpose and scope.
-- Initial Structural Explainability repository declaration.
+- Structural Explainability repository declaration.
 - Citation metadata and MIT license.
+- Initial curated bibliography of 41 references across nine research areas.
+- Controlled vocabulary documenting 73 curator-supplied keywords
+  across five metadata dimensions.
+- Separate bibliography for community-contributed references.
+- Contribution guidelines and editorial review procedures.
+- Integration with se-bibliography v0.2.0 for independent analysis,
+  visualization and machine-readable data generation.
+- Publication timelines, research area distributions, author analyses,
+  keyword distributions and interactive relationship heatmaps.
+- Complete, within-prefix, cross-prefix and filtered relationship networks.
+- Automated bibliography validation and GitHub Pages publication
+  infrastructure.
+- Python package infrastructure supporting future domain-specific
+  research software and independently versioned releases.
+
+### Limitations
+
+- The collection is an initial research bibliography,
+  not a completed or comprehensive literature review.
+- Curator-supplied keywords do not constitute a mathematical taxonomy.
+- Bibliographic associations do not establish mathematical correctness
+  or intellectual influence.
 
 ---
 
@@ -52,7 +74,7 @@ git rev-parse --show-object-format
 1. Open the GitHub repository.
 2. Select Settings / Rules / Rulesets.
 3. Select New ruleset / New branch ruleset.
-4. Name it "**Protect main**.
+4. Name it **Protect main**.
 5. Set Enforcement status to Active.
 6. On Branch targeting criteria, click
    **Add target/**, **Include default branch**.
@@ -92,6 +114,37 @@ uvx cffconvert --validate
 uvx gha-tools@latest autoupdate --version-strategy=specific --pin=all --write .github/workflows
 
 uvx zizmor@latest .github/ --fix
+```
+
+Validate.
+
+```shell
+uvx --python 3.15 se-bibliography@latest validate
+
+uvx --python 3.15 se-bibliography@latest build --public-base-url https://structural-explainability.github.io/se-bibliography-math-ops/
+
+# generate network views
+uvx --python 3.15 se-bibliography@latest networks --prefix topic
+
+uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain method
+
+uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
+```
+
+Preview:
+
+```shell
+uv run python -m zensical serve --open
+```
+
+Final validation and preparation for release.
+
+```shell
+uvx se-manifest-schema validate-manifest --strict
+uvx cffconvert --validate
+./sit.ps1
+uv build
+uvx twine check dist/*
 ```
 
 ### Task 3. Git Add-Commit-Push, Then Tag

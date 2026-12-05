@@ -1,0 +1,14 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "76ec7a3668b4b7df3facf6429b88806aa90a11e1eb510095fefb552754b0e0ca",
+    "commit": null
+  },
+  "row_dimension": "prefix:domain",
+  "column_dimension": "prefix:method",
+  "counts": {
+    "domain:number-theory": {
+      "method:ai-assisted-discovery": 2
+    }
+  }
+}

@@ -40,6 +40,9 @@ not a comprehensive bibliography of mathematics.
 
 ## Bibliography
 
+The [keyword vocabulary](references-keywords.md)
+documents the supplied metadata dimensions.
+
 The canonical bibliography is maintained in
 [references-curated.bib](references-curated.bib) using BibTeX.
 
@@ -86,12 +89,28 @@ and explain its relevance to the scope of the bibliography.
 
 Proposed changes are subject to editorial review.
 
+See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions
+on adding entries to [references-contributed.bib](references-contributed.bib).
+
+## Analysis
+
+Analysis and visualization are provided by
+[se-bibliography](https://github.com/structural-explainability/se-bibliography).
+
+```shell
+uvx --python 3.15 se-bibliography@latest validate
+
+uvx --python 3.15 se-bibliography@latest build --public-base-url https://structural-explainability.github.io/se-bibliography-math-ops/
+
+uv run python -m zensical serve --open
+```
+
 ## Status
 
 Active curation.
 
-The collection is evolving and is not intended
-to represent a completed systematic literature review.
+The draft collection is evolving and is not
+a completed literature review.
 
 ## Citation
 

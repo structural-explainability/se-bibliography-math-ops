@@ -1,0 +1,18 @@
+{
+  "provenance": {
+    "source": "references-curated.bib",
+    "sha256": "76ec7a3668b4b7df3facf6429b88806aa90a11e1eb510095fefb552754b0e0ca",
+    "commit": null
+  },
+  "counts": {
+    "Mathematical Foundations and Abstraction": 6,
+    "Mathematical Reasoning, Proof Planning, Analogy and Transfer": 5,
+    "Automated Mathematical Discovery and Theory Formation": 3,
+    "Mathematical Knowledge Organization and Representation": 4,
+    "Fine-Grained Scholarly Knowledge, Citation and Provenance": 9,
+    "Formal Mathematics and Proof Infrastructure": 3,
+    "AI-Assisted Mathematics and Knowledge Reuse": 3,
+    "Case Study: The Alpoge--Claude Riemann Hypothesis Development": 7,
+    "Literature Exploration and Visualization": 1
+  }
+}

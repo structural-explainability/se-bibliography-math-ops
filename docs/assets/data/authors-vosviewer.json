@@ -1,0 +1,1122 @@
+{
+  "network": {
+    "items": [
+      {
+        "id": 1,
+        "label": "Alpöge, Levent",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 2,
+        "label": "Askianakis, Leonidas",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 3,
+        "label": "Auer, Sören",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 4,
+        "label": "Avigad, Jeremy",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 5,
+        "label": "Beck, Fabian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 6,
+        "label": "Behrend, F. A.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 7,
+        "label": "Brosse, Nicolas",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 8,
+        "label": "Bundy, Alan",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 9,
+        "label": "Carette, Jacques",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 10,
+        "label": "Ciccarese, Paolo N.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 11,
+        "label": "Clark, Tim",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 12,
+        "label": "Colton, Simon",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 13,
+        "label": "Constantin, Alexandru",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 14,
+        "label": "D'Souza, Jennifer",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 15,
+        "label": "Eilenberg, Samuel",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 16,
+        "label": "Fabris, Erika",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 17,
+        "label": "Farfar, Kheir Eddine",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 18,
+        "label": "Farmer, William M.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 19,
+        "label": "Gibson, Andrew",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 20,
+        "label": "Goble, Carole A.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 21,
+        "label": "Gong, Jiaqi",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 22,
+        "label": "Groth, Paul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 23,
+        "label": "Haris, Muhammad",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 24,
+        "label": "Hasan, Md Kamrul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 25,
+        "label": "He, Yunkun",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 26,
+        "label": "Holtz, Olga",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 27,
+        "label": "Jaradeh, Mohamad Yaser",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 28,
+        "label": "Jiang, Hankun",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 29,
+        "label": "Jiang, Junliu",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 30,
+        "label": "Kabir, Mohsinul",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 31,
+        "label": "Kirkley, Alec",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 32,
+        "label": "Koch, Sebastian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 33,
+        "label": "Kohlhase, Michael",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 34,
+        "label": "Kong, Soonho",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 35,
+        "label": "Korniłowicz, Artur",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 36,
+        "label": "Kuhn, Tobias",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 37,
+        "label": "Li, Jia",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 38,
+        "label": "Li, Shenglin",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 39,
+        "label": "Lyu, Yuwei",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 40,
+        "label": "Mac Lane, Saunders",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 41,
+        "label": "Mahmud, Hasan",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 42,
+        "label": "Melis, Erica",
+        "weights": {
+          "Documents": 3
+        }
+      },
+      {
+        "id": 43,
+        "label": "Oelen, Allard",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 44,
+        "label": "Owen, Stephen Griffith",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 45,
+        "label": "Peroni, Silvio",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 46,
+        "label": "Pettifer, Steve",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 47,
+        "label": "Prinz, Manuel",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 48,
+        "label": "RH Lean Roadmap Project",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 49,
+        "label": "Rabe, Florian",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 50,
+        "label": "Raiyan, Syed Rifat",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 51,
+        "label": "Ramírez Molina, Abel Andrés",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 52,
+        "label": "Riemann, Bernhard",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 53,
+        "label": "Rubinstein, Michael",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 54,
+        "label": "Sernau, Luke",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 55,
+        "label": "Shotton, David",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 56,
+        "label": "Siekmann, Jörg",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 57,
+        "label": "Silvello, Gianmaria",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 58,
+        "label": "Stepanov, S. A.",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 59,
+        "label": "Stocker, Markus",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 60,
+        "label": "Szeremeta, Łukasz",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 61,
+        "label": "Tan, Si-Cheng",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 62,
+        "label": "Tchebichef, Pafnuty Lvovich",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 63,
+        "label": "The mathlib Community",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 64,
+        "label": "Tomaszuk, Dominik",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 65,
+        "label": "Ullrich, Sebastian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 66,
+        "label": "Velterop, Jan",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 67,
+        "label": "Vitali, Fabio",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 68,
+        "label": "Vogt, Lars",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 69,
+        "label": "Walsh, Toby",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 70,
+        "label": "Weil, André",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 71,
+        "label": "Weiskopf, Daniel",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 72,
+        "label": "Wiens, Vitalis",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 73,
+        "label": "Zhang, Jian",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 74,
+        "label": "Zhang, Xiaoyang",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 75,
+        "label": "de Moura, Leonardo",
+        "weights": {
+          "Documents": 2
+        }
+      },
+      {
+        "id": 76,
+        "label": "van Doorn, Floris",
+        "weights": {
+          "Documents": 1
+        }
+      },
+      {
+        "id": 77,
+        "label": "von Raumer, Jakob",
+        "weights": {
+          "Documents": 1
+        }
+      }
+    ],
+    "links": [
+      {
+        "source_id": 3,
+        "target_id": 14,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 23,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 27,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 3,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 34,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 75,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 76,
+        "strength": 1
+      },
+      {
+        "source_id": 4,
+        "target_id": 77,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 32,
+        "strength": 1
+      },
+      {
+        "source_id": 5,
+        "target_id": 71,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 37,
+        "strength": 1
+      },
+      {
+        "source_id": 7,
+        "target_id": 39,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 12,
+        "strength": 1
+      },
+      {
+        "source_id": 8,
+        "target_id": 69,
+        "strength": 1
+      },
+      {
+        "source_id": 9,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 11,
+        "strength": 1
+      },
+      {
+        "source_id": 10,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 11,
+        "target_id": 20,
+        "strength": 1
+      },
+      {
+        "source_id": 12,
+        "target_id": 69,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 45,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 46,
+        "strength": 1
+      },
+      {
+        "source_id": 13,
+        "target_id": 67,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 17,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 23,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 27,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 14,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 15,
+        "target_id": 40,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 36,
+        "strength": 1
+      },
+      {
+        "source_id": 16,
+        "target_id": 57,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 23,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 27,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 17,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 22,
+        "strength": 1
+      },
+      {
+        "source_id": 19,
+        "target_id": 66,
+        "strength": 1
+      },
+      {
+        "source_id": 21,
+        "target_id": 38,
+        "strength": 1
+      },
+      {
+        "source_id": 21,
+        "target_id": 51,
+        "strength": 1
+      },
+      {
+        "source_id": 22,
+        "target_id": 66,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 27,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 23,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 24,
+        "target_id": 30,
+        "strength": 1
+      },
+      {
+        "source_id": 24,
+        "target_id": 41,
+        "strength": 1
+      },
+      {
+        "source_id": 24,
+        "target_id": 50,
+        "strength": 1
+      },
+      {
+        "source_id": 25,
+        "target_id": 28,
+        "strength": 1
+      },
+      {
+        "source_id": 25,
+        "target_id": 29,
+        "strength": 1
+      },
+      {
+        "source_id": 25,
+        "target_id": 31,
+        "strength": 1
+      },
+      {
+        "source_id": 25,
+        "target_id": 74,
+        "strength": 1
+      },
+      {
+        "source_id": 27,
+        "target_id": 43,
+        "strength": 1
+      },
+      {
+        "source_id": 27,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 27,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 27,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 27,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 28,
+        "target_id": 29,
+        "strength": 1
+      },
+      {
+        "source_id": 28,
+        "target_id": 31,
+        "strength": 1
+      },
+      {
+        "source_id": 28,
+        "target_id": 74,
+        "strength": 1
+      },
+      {
+        "source_id": 29,
+        "target_id": 31,
+        "strength": 1
+      },
+      {
+        "source_id": 29,
+        "target_id": 74,
+        "strength": 1
+      },
+      {
+        "source_id": 30,
+        "target_id": 41,
+        "strength": 1
+      },
+      {
+        "source_id": 30,
+        "target_id": 50,
+        "strength": 1
+      },
+      {
+        "source_id": 31,
+        "target_id": 74,
+        "strength": 1
+      },
+      {
+        "source_id": 32,
+        "target_id": 71,
+        "strength": 1
+      },
+      {
+        "source_id": 33,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 33,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 33,
+        "target_id": 49,
+        "strength": 2
+      },
+      {
+        "source_id": 34,
+        "target_id": 75,
+        "strength": 1
+      },
+      {
+        "source_id": 34,
+        "target_id": 76,
+        "strength": 1
+      },
+      {
+        "source_id": 34,
+        "target_id": 77,
+        "strength": 1
+      },
+      {
+        "source_id": 35,
+        "target_id": 60,
+        "strength": 1
+      },
+      {
+        "source_id": 35,
+        "target_id": 64,
+        "strength": 1
+      },
+      {
+        "source_id": 36,
+        "target_id": 57,
+        "strength": 1
+      },
+      {
+        "source_id": 37,
+        "target_id": 39,
+        "strength": 1
+      },
+      {
+        "source_id": 38,
+        "target_id": 51,
+        "strength": 1
+      },
+      {
+        "source_id": 41,
+        "target_id": 50,
+        "strength": 1
+      },
+      {
+        "source_id": 42,
+        "target_id": 56,
+        "strength": 1
+      },
+      {
+        "source_id": 43,
+        "target_id": 47,
+        "strength": 1
+      },
+      {
+        "source_id": 43,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 43,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 43,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 45,
+        "target_id": 46,
+        "strength": 1
+      },
+      {
+        "source_id": 45,
+        "target_id": 67,
+        "strength": 1
+      },
+      {
+        "source_id": 46,
+        "target_id": 67,
+        "strength": 1
+      },
+      {
+        "source_id": 47,
+        "target_id": 59,
+        "strength": 1
+      },
+      {
+        "source_id": 47,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 47,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 49,
+        "target_id": 9,
+        "strength": 1
+      },
+      {
+        "source_id": 49,
+        "target_id": 18,
+        "strength": 1
+      },
+      {
+        "source_id": 55,
+        "target_id": 13,
+        "strength": 1
+      },
+      {
+        "source_id": 55,
+        "target_id": 45,
+        "strength": 1
+      },
+      {
+        "source_id": 55,
+        "target_id": 46,
+        "strength": 1
+      },
+      {
+        "source_id": 55,
+        "target_id": 67,
+        "strength": 1
+      },
+      {
+        "source_id": 59,
+        "target_id": 68,
+        "strength": 1
+      },
+      {
+        "source_id": 59,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 60,
+        "target_id": 64,
+        "strength": 1
+      },
+      {
+        "source_id": 61,
+        "target_id": 73,
+        "strength": 1
+      },
+      {
+        "source_id": 68,
+        "target_id": 72,
+        "strength": 1
+      },
+      {
+        "source_id": 75,
+        "target_id": 65,
+        "strength": 1
+      },
+      {
+        "source_id": 75,
+        "target_id": 76,
+        "strength": 1
+      },
+      {
+        "source_id": 75,
+        "target_id": 77,
+        "strength": 1
+      },
+      {
+        "source_id": 76,
+        "target_id": 77,
+        "strength": 1
+      }
+    ]
+  }
+}

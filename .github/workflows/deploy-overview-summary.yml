@@ -1,0 +1,36 @@
+# ============================================================
+# .github/workflows/deploy-overview-summary.yml
+# ============================================================
+# Updated: 2026-12-05
+#
+# WHAT: Generate the bibliography overview independently.
+# WHY: Provide an independently executable summary capability.
+# OBS: Generates artifacts, not a second Pages deployment.
+# ============================================================
+
+name: Deploy Overview Summary
+
+on:
+  workflow_call:
+    inputs:
+      package-spec:
+        description: Analytical package source
+        type: string
+        default: se-bibliography==0.2.0
+
+  workflow_dispatch:
+    inputs:
+      package-spec:
+        description: Analytical package source
+        type: string
+        default: se-bibliography==0.2.0
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    uses: ./.github/workflows/deploy-bibliography-view.yml
+    with:
+      view: summary
+      package-spec: ${{ inputs.package-spec }}
