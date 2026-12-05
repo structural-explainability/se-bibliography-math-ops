@@ -1,7 +1,7 @@
 # ============================================================
-# zensical.toml (ALL-PY-SRC-REPOS)
+# zensical.toml (ALL-PY-SRC-REPOS + CUSTOM)
 # ============================================================
-# Updated: 2026-08-26
+# Updated: 2026-12-05 snippets to open overview by default
 #
 # REQ: Python src/ repositories SHOULD provide documentation configuration.
 # NEED: plugins.mkdocstrings for src/ api generation.
@@ -9,7 +9,7 @@
 # WHY: Centralizes project documentation configuration.
 
 [project]
-site_name = "Docs" # CUSTOM: Set the name that appears in the browser tab.
+site_name = "Mathematical Operations Bibliography" # CUSTOM: Set the name that appears in the browser tab.
 site_url = "https://structural-explainability.github.io/se-bibliography-math-ops/"
 repo_url = "https://github.com/structural-explainability/se-bibliography-math-ops"
 repo_name = "se-bibliography-math-ops"
@@ -26,6 +26,7 @@ social = [
 
 [project.markdown_extensions]
 md_in_html = {} # WHY: Allow Markdown inside HTML blocks when the opening tag includes `markdown`, e.g. <details markdown>...</details>
+pymdownx.snippets = { base_path = ["docs"], check_paths = true }
 pymdownx.superfences = {} # WHY: Enables support for fenced code blocks with syntax highlighting and custom options.
 
 # ------------------------------------------------------------
