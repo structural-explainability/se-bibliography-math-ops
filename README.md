@@ -41,7 +41,7 @@ not a comprehensive bibliography of mathematics.
 ## Bibliography
 
 The canonical bibliography is maintained in
-[references.bib](references.bib) using BibTeX.
+[references-curated.bib](references-curated.bib) using BibTeX.
 
 References are organized into sections
 and enriched with keywords to support computational

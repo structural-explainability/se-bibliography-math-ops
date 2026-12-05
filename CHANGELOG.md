@@ -32,12 +32,11 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - Versions are driven by git tags.
 - Tag `vX.Y.Z` to release.
 
-
 ## Release Procedure (Required)
 
 Follow these steps exactly when creating a new release.
 
-### One-Time GitHub Repo Creation (SHA-265)
+### One-Time GitHub Repo Creation (SHA-256)
 
 Init GitHub pilot repo using SHA-256 (rather than default SHA-1)
 and verify:
@@ -52,7 +51,7 @@ git rev-parse --show-object-format
 
 1. Open the GitHub repository.
 2. Select Settings / Rules / Rulesets.
-3. Select New ruleset / New tag ruleset.
+3. Select New ruleset / New branch ruleset.
 4. Name it "**Protect main**.
 5. Set Enforcement status to Active.
 6. On Branch targeting criteria, click
