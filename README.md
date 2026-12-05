@@ -112,6 +112,17 @@ Active curation.
 The draft collection is evolving and is not
 a completed literature review.
 
+## Fun Places to Start
+
+- [2019: ⭐Big Math and the One-Brain Barrier A Position Paper and Architecture Proposal](https://arxiv.org/abs/1904.10405)
+- [2026: ⭐Recombining earlier mathematics in an AI-assisted proof: The Alpöge-Claude Lean proof of the Riemann hypothesis](https://arxiv.org/abs/2612.00887)
+
+## More
+
+- [1995: ⭐A Model of Analogy-Driven Proof-Plan Construction](https://ijcai.org/proceedings/1995/24)
+- [2026: ⭐Knowledge Compression and Reuse in AI and Human Contributions to Mathematics](https://arxiv.org/abs/2612.04372)
+- [2026: ⭐Mapping Scholarly Knowledge: A Systematic Review of Knowledge Graphs for Academic Papers (login req)](https://www.sciencedirect.com/science/article/pii/S0306457326002335)
+
 ## Citation
 
 See [CITATION.cff](CITATION.cff) for citation information.
