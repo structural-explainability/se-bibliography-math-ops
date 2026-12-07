@@ -17,6 +17,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 - Generate keyword networks for every discovered prefix and prefix pair
   instead of naming prefixes in workflows (requires se-bibliography 0.4.0).
 - Generate the coverage view.
+- Generated explore pages live in `docs/explore-<name>/index.md`
+  so embedded chart paths resolve for repository link checks
+  (requires se-bibliography 0.5.0). Site URLs are unchanged.
 
 ---
 
@@ -116,9 +119,7 @@ NOTE: If **se-bibliography** gets updated, change its version in:
 ```shell
 uvx se-manifest-schema validate-manifest --strict
 uvx cffconvert --validate
-```
 
-```shell
 ./sit.ps1
 
 uvx gha-tools@latest autoupdate --version-strategy=specific --pin=all --write .github/workflows
@@ -158,7 +159,7 @@ uv run python -m zensical serve --open
 ### Task 3. Git Add-Commit-Push, Then Tag
 
 ```shell
-git add -A
+git add .
 git commit -m "Prep X.Y.Z"
 git push -u origin main
 ```

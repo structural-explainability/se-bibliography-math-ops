@@ -73,7 +73,7 @@ classifiers = [
 # === 4. PROJECT RUNTIME ===
 # REQ: Keep runtime dependencies minimal.
 dependencies = [
-    "se-bibliography>=0.4.0", # WHY: Reuse general-purpose bibliography analysis.
+    "se-bibliography>=0.5.0", # WHY: Reuse general-purpose bibliography analysis.
 ]
 
 # === 5. PROJECT URLS ===
