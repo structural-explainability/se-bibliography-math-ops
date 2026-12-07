@@ -1,6 +1,5 @@
 # Mathematical Operations Bibliography
 
-Explore historical and contemporary scholarship on mathematical operations,
-reasoning, knowledge organization and reuse across domains.
+Explore historical and contemporary scholarship.
 
 --8<-- "overview.md"

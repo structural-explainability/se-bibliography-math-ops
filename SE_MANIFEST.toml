@@ -26,7 +26,7 @@ role = "bibliography"
 
 [depends]
 required = [
-    { repository = "structural-explainability/se-bibliography", kind = "tooling", version = ">=0.3.0", reason = "Bibliography analysis and visualization." },
+    { repository = "structural-explainability/se-bibliography", kind = "tooling", version = ">=0.4.0", reason = "Bibliography analysis and visualization." },
 ]
 optional = []
 

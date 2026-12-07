@@ -14,6 +14,9 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
 ### Changed
 
 - Open Overview on docs/index.md by default.
+- Generate keyword networks for every discovered prefix and prefix pair
+  instead of naming prefixes in workflows (requires se-bibliography 0.4.0).
+- Generate the coverage view.
 
 ---
 
@@ -130,10 +133,8 @@ uvx --python 3.15 se-bibliography@latest validate
 
 uvx --python 3.15 se-bibliography@latest build --public-base-url https://structural-explainability.github.io/se-bibliography-math-ops/
 
-# generate network views
-uvx --python 3.15 se-bibliography@latest networks --prefix topic
-
-uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain method
+# generate network views for every discovered keyword prefix and pair
+uvx --python 3.15 se-bibliography@latest networks --each-prefix
 
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```

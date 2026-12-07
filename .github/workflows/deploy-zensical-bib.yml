@@ -1,7 +1,7 @@
 # ============================================================
 # .github/workflows/deploy-zensical-bib.yml (ALL-PY-REPOS + CUSTOM)
 # ============================================================
-# Updated: 2026-12-05
+# Updated: 2026-12-06
 #
 # WHAT: A GitHub Actions workflow that automatically publishes project documentation.
 #       GitHub Actions is GitHub's built-in project automation service.
@@ -81,9 +81,9 @@ jobs:
           - keywords
           - dimensions
           - networks
+          - coverage
           - export
-          - networks-topic
-          - networks-domain-method
+          - networks-prefixes
           - networks-repeated
 
     uses: $/.github/workflows/deploy-bibliography-view.yml

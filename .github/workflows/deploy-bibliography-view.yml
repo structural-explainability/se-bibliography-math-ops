@@ -1,7 +1,7 @@
 # ============================================================
 # .github/workflows/deploy-bibliography-view.yml
 # ============================================================
-# Updated: 2026-12-05
+# Updated: 2026-12-06
 #
 # WHAT: Generate an independently owned bibliography view.
 # WHY: Keep analytical capabilities independently executable.
@@ -40,9 +40,9 @@ on:
           - keywords
           - dimensions
           - networks
+          - coverage
           - export
-          - networks-topic
-          - networks-domain-method
+          - networks-prefixes
           - networks-repeated
       package-spec:
         description: Analytical package source
@@ -83,14 +83,12 @@ jobs:
           set -euo pipefail
 
           case "$VIEW" in
-            summary|sections|timeline|authors|keywords|dimensions|networks|export)
+            summary|sections|timeline|authors|keywords|dimensions|networks|coverage|export)
               args=("$VIEW")
               ;;
-            networks-topic)
-              args=(networks --prefix topic)
-              ;;
-            networks-domain-method)
-              args=(networks --cross-prefix domain method)
+            networks-prefixes)
+              # WHY: Prefixes are discovered from the bibliography, never named here.
+              args=(networks --each-prefix)
               ;;
             networks-repeated)
               args=(networks --min-cooccurrence 2)
