@@ -105,8 +105,8 @@ git rev-parse --show-object-format
 
 NOTE: If **se-bibliography** gets updated, change its version in:
 
-- `pyproject.toml` - update se-bibiliography version
-- `SE_MANIFEST.toml` - update se-bibiliography version
+- `pyproject.toml` - update se-bibliography version
+- `SE_MANIFEST.toml` - update se-bibliography version
 
 ### Task 2. Set Up and Validate
 
