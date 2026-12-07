@@ -16,7 +16,7 @@
 
 <iframe
   src="../assets/html/references-sections-pie.html"
-  title="Research area proportions"
+  title="References by Bibliography Section"
   height="530"
   loading="lazy"
   style="width: 100%; border: 0;"

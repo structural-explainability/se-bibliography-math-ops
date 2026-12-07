@@ -23,7 +23,7 @@ on:
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
   workflow_dispatch:
     inputs:
@@ -47,7 +47,7 @@ on:
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
 permissions:
   contents: read
@@ -65,7 +65,7 @@ jobs:
 
     steps:
       - name: Checkout repository code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
 
@@ -110,7 +110,7 @@ jobs:
             --commit "$GITHUB_SHA"
 
       - name: Upload analytical artifacts
-        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
           name: bibliography-${{ inputs.view }}
           path: generated/view/

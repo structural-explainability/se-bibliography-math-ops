@@ -1,16 +1,47 @@
 # ============================================================
-# .gitattributes (CUSTOM-SE-PILOT)
+# .gitattributes (ALL-REPOS)
 # ============================================================
-# Updated: 2026-11-05
+# Updated: 2026-10-11
 #
-# REQ: Preserve critical research evidence bytes without Git line-ending
-# normalization.
-# REQ: All professional GitHub repositories SHOULD include .gitattributes.
-# WHY: Keep line endings, diffs, merges, and file classification consistent
-# across Windows, macOS, Linux, GitHub Actions, and other environments.
-# CUSTOM: Repository-specific rules appear after the ALL-REPOS rules so they
-# can override universal defaults where exact evidence bytes must be preserved.
-# Git attributes: https://git-scm.com/docs/gitattributes
+# WHAT: A Git configuration file that defines how Git handles project files.
+#       It identifies text and binary files, controls line endings,
+#       and influences how Git compares and merges files.
+#
+# WHEN: Use in professional projects where files are shared through Git,
+#       particularly across Windows, macOS, and Linux.
+#
+# WHY: Different operating systems and development tools may handle files
+#      differently. Inconsistent line endings can create unnecessary
+#      Git changes, complicate code reviews, and cause execution problems.
+#      Binary files also require different handling than text files.
+#      Shared Git attributes help maintain consistent repository contents
+#      and make changes easier to review and reproduce.
+#
+# HOW: Git reads this file when adding, checking out, comparing, or merging
+#      project files. General rules apply unless more specific rules exist.
+#      Text files normally use LF line endings, while binary files are
+#      preserved without text conversion.
+#
+# SKILLS: Git, Git attributes, line endings, text and binary files,
+#         cross-platform development, version control, and collaboration.
+#
+# TOOLS: Git uses .gitattributes to control file handling.
+#        .editorconfig guides editors when creating and editing files.
+#        Both support consistent formatting across development environments.
+#
+# REQ: Professional GitHub repositories SHOULD include .gitattributes.
+# REQ: The filename MUST be exactly .gitattributes.
+#
+# OBS: .editorconfig and .gitattributes serve complementary purposes.
+#      .editorconfig establishes editor formatting conventions.
+#      .gitattributes establishes Git's rules for handling tracked files.
+#      Neither replaces the other.
+#
+# CUSTOM: Add repository-specific rules when files require different handling.
+#
+# SEE: https://git-scm.com/docs/gitattributes
+# ============================================================
+
 
 # === Core defaults ===
 
@@ -209,24 +240,3 @@ desktop.ini  binary
 # WHY: Exclude documentation and tests from GitHub language statistics.
 docs/**   linguist-documentation
 tests/**  linguist-documentation
-
-
-# ============================================================
-# === CUSTOM: Preserved research evidence ===
-# ============================================================
-
-# WHY: These research artifacts are hash-recorded or otherwise treated as
-# byte-preserved evidence.
-# WHY: -text disables Git line-ending normalization without marking the files
-# binary, so readable text diffs remain available.
-# NOTE: These rules appear after the ALL-REPOS rules because later matching
-# rules override earlier attributes for the same paths.
-
-validation/**/source.*.json            -text
-validation/**/target.*.json            -text
-validation/**/attestation.jsonl        -text
-generalization/sources/**              -text
-generalization/results/** -text
-
-# Preserve all executor smoke evidence exactly as generated.
-validation/executor-smoke/** -text

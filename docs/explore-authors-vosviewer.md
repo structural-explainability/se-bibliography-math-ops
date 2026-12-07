@@ -11,6 +11,15 @@ Eligible isolated nodes remain in the data.
 
 Nodes: **77**. Links: **115**.
 
+<iframe
+  src="https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Fauthors-vosviewer.json&amp;simple_ui=true"
+  title="Authors Network"
+  height="600"
+  loading="lazy"
+  allowfullscreen
+  style="width: 100%; border: 0;"
+></iframe>
+
 [Network JSON](assets/data/authors-vosviewer.json)
 
 [Explore in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Fauthors-vosviewer.json)

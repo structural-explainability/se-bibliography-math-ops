@@ -16,21 +16,21 @@ on:
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
   workflow_dispatch:
     inputs:
       package-spec:
         description: Analytical package source
         type: string
-        default: se-bibliography==0.2.0
+        default: se-bibliography@latest
 
 permissions:
   contents: read
 
 jobs:
   generate:
-    uses: ./.github/workflows/deploy-bibliography-view.yml
+    uses: $/.github/workflows/deploy-bibliography-view.yml
     with:
       view: summary
       package-spec: ${{ inputs.package-spec }}

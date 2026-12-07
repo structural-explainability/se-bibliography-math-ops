@@ -9,19 +9,9 @@
 > exploration, and cross-domain reuse of mathematical
 > knowledge and operations.
 
-## Purpose
-
-This repository supports the Structural Explainability
-investigation of mathematical operations, their decomposition,
-correspondence, composition, and reuse across domains.
-
-The collection brings together historical and contemporary
-scholarship to help illuminate the structures, relationships,
-and mechanisms underlying mathematical reasoning and discovery.
-
 ## Scope
 
-The bibliography includes contributions relevant to:
+This bibliography includes contributions relevant to:
 
 - Mathematical foundations, abstraction, and reasoning.
 - Decomposition, composition, analogy, and cross-domain transfer.
@@ -31,12 +21,7 @@ The bibliography includes contributions relevant to:
 - Human- and AI-assisted mathematical research.
 - Literature exploration and knowledge visualization.
 
-Historical works are included when they help illuminate
-mathematical mechanisms, intellectual relationships,
-or subsequent developments.
-
-This is a curated research bibliography,
-not a comprehensive bibliography of mathematics.
+This is a curated and evolving bibliography with a limited scope.
 
 ## Bibliography
 
@@ -47,7 +32,7 @@ The canonical bibliography is maintained in
 [references-curated.bib](references-curated.bib) using BibTeX.
 
 References are organized into sections
-and enriched with keywords to support computational
+and enriched with keywords to support
 exploration across multiple research areas.
 
 Each publication appears only once in the bibliography,
@@ -58,35 +43,22 @@ and source links are preserved where available.
 
 ## Curation
 
-Inclusion is guided by relevance to the Math Ops investigation.
-
+Inclusion is guided by relevance to the investigation.
 Curator-supplied keywords and annotations support discovery
 and exploration and remain distinct from authors'
 original contributions.
 
-## Research Context
+## Context
 
-This project is part of the broader
-Structural Explainability research program.
-
-It provides a scholarly foundation for Math Ops,
-an investigation of the functional organization
-of mathematical knowledge and operations.
-
-The bibliography does not presume a particular taxonomy,
-theory, or set of fundamental mathematical operations.
-
-Understanding existing literature always precedes
-the development of new research.
+This project is part of a broader research program.
+The bibliography does not presume a particular taxonomy or grouping.
 
 ## Contributing
 
 Contributions that improve the accuracy, completeness,
 or usefulness of the collection are welcome.
-
 Proposed additions should identify the publication
 and explain its relevance to the scope of the bibliography.
-
 Proposed changes are subject to editorial review.
 
 See [CONTRIBUTING.md](CONTRIBUTING.md) for instructions
@@ -106,8 +78,6 @@ uv run python -m zensical serve --open
 ```
 
 ## Status
-
-Active curation.
 
 The draft collection is evolving and is not
 a completed literature review.

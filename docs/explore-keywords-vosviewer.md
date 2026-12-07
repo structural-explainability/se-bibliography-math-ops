@@ -11,6 +11,15 @@ Eligible isolated nodes remain in the data.
 
 Nodes: **73**. Links: **206**.
 
+<iframe
+  src="https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Fkeywords-vosviewer.json&amp;simple_ui=true"
+  title="Keywords Network"
+  height="600"
+  loading="lazy"
+  allowfullscreen
+  style="width: 100%; border: 0;"
+></iframe>
+
 [Network JSON](assets/data/keywords-vosviewer.json)
 
 [Explore in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Fkeywords-vosviewer.json)

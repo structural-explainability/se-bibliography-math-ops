@@ -1,19 +1,50 @@
 # ============================================================
-# .gitignore (CUSTOM-SE-PILOT)
+# .gitignore (ALL-REPOS)
 # ============================================================
-# Updated: 2026-11-05
-
-# === CUSTOM: Additional ignores ===
-
-# SEE THE LOGs section below for additional customization.
-
-# WHY: This repository generates bin directories that should not be tracked.
-# NOTE: Unlike /bin/, bin/ applies to matching directories at any repository depth.
-bin/
-
+# Updated: 2026-10-11
+#
+# WHAT: A Git configuration file that identifies files and directories
+#       that should not be included in the repository's version history.
+#       Git uses this file to determine which untracked files to ignore.
+#
+# WHEN: Use in professional repositories managed with Git.
+#       Git automatically applies these rules when working with files.
+#
+# WHY: Version the files we create and maintain for this project.
+#      Avoid tracking downloaded dependencies, generated output,
+#      temporary files, local settings, and sensitive information.
+#      Other projects maintain the source code and version history
+#      of their own dependencies.
+#
+# HOW: List file and directory patterns below.
+#      Patterns work across different languages, tools, and project types.
+#      Sections are organized by purpose for easier maintenance.
+#
+#      In VS Code, open the 'Outline view' in the Explorer sidebar to
+#      see and navigate the different sections of this file.
+#      Requires the recommended 'Comment Section Outline' extension
+#      (see .vscode/extensions.json).
+#
+# TOOLS: Git tracks changes to project files and maintains version history.
+#        .gitignore controls which untracked files Git ignores.
+#
+# SKILLS: Git, version control, repository management,
+#         file patterns, dependency management, and project maintenance.
+#
+# REQ: All professional GitHub project repositories MUST include .gitignore.
+# REQ: Never commit secrets or private credentials.
+#
+# OBS: .gitignore does not remove files already tracked by Git.
+# OBS: Dependency manifests and lockfiles should generally be committed
+#      even when downloaded dependencies are ignored.
+# OBS: Patterns for unused tools or languages are generally harmless.
+#
+# ALT: Repositories may customize ignores while preserving safety rules.
+# CUSTOM: Delete sections that are not needed for the project.
+# CUSTOM: Add project-specific patterns when necessary.
 #
 # ============================================================
-# === How .gitignore patterns work ===
+# === INTRO: How .gitignore patterns work ===
 # ============================================================
 # NOTE: .gitignore uses glob-style patterns, not regular expressions.
 #
@@ -57,15 +88,9 @@ bin/
 # only a repository-root file should be ignored.
 # ============================================================
 
-
-# === Generated files for supported repositories ===
-
-# WHY: Generated analytics and guide-context artifacts should be rebuilt rather
-# than committed.
-# NOTE: These entries are harmless in repositories that do not generate them.
-docs/assets/data/view-analytics.json
-docs/assets/data/guide-context.json
-
+# ============================================================
+# === SECTION: UNIVERSAL ===
+# ============================================================
 
 # === Environment variables and secrets ===
 
@@ -148,22 +173,14 @@ ehthumbs.db
 .~lock.*#
 
 
-# === CUSTOM: Logs and generated runtime output ===
+# === Logs and generated runtime output ===
 
 # WHY: Ignore logs and runtime output by default.
 # ALT: Explicitly re-include a specific log only when it is intentionally used
 # as project evidence.
 *.log
 logs/
-
-# CUSTOM: Generalization logs are intentional experiment evidence.
-# WHY: Preserve converter, validator, and evaluator logs generated under
-# the frozen generalization execution protocol.
-# NOTE: These exceptions MUST follow *.log because later .gitignore rules
-# take precedence.
-!generalization/results/**/transform.log
-!generalization/results/**/validation.log
-!generalization/results/**/evaluation.log
+# !/project.log
 
 
 # === Generic caches ===
@@ -180,12 +197,17 @@ logs/
 /bin/
 
 
-# === Markup and documentation ===
+# ============================================================
+# === SECTION: PROJECT DOCS ===
+# ============================================================
 
 # WHY: Static site build output is generated from the documentation source.
 # NOTE: Zensical uses site/ as the generated site output directory.
 site/
 
+# ============================================================
+# === SECTION: PYTHON ===
+# ============================================================
 
 # === Python environments ===
 
@@ -249,7 +271,7 @@ coverage.lcov
 .tox/
 
 
-# === Notebooks and marimo ===
+# === Python notebooks and marimo ===
 
 # WHY: Jupyter notebook checkpoint state is generated.
 .ipynb_checkpoints/
@@ -262,7 +284,10 @@ coverage.lcov
 # WHY: These files may be required to reproduce or publish the application.
 
 
-# === Node dependencies ===
+# ============================================================
+# === SECTION: NODE ===
+# ============================================================
+# Some tooling and projects require Node.js and its dependencies.
 
 # WHY: Node dependencies are restored from package-lock.json with npm ci.
 node_modules/
@@ -282,6 +307,9 @@ node_modules/
 .yarn/build-state.yml
 .yarn/install-state.gz
 
+# ============================================================
+# === SECTION: TYPESCRIPT AND JAVASCRIPT ===
+# ============================================================
 
 # === TypeScript and JavaScript build output ===
 
@@ -308,22 +336,34 @@ coverage/
 # WHY: VSIX packages are generated release artifacts.
 *.vsix
 
+# ============================================================
+# === SECTION: COMPUTER-CHECKED MATHEMATICAL PROOFS (LEAN) ===
+# ============================================================
 
-# === pup-up temporary fragments ===
+# === Lean ===
 
-# WHY: pup-up may provide temporary configuration fragments for manual merging.
-# WHY: Ruff settings belong in the repository's authoritative pyproject.toml.
-# NOTE: Remove this rule when pup-up directly reconciles the managed Ruff
-# configuration in pyproject.toml and no longer creates this fragment.
-/pyproject.toml.ruff
+# WHAT: Lean is a programming language and proof assistant used to
+#       express mathematical definitions, theorems, and proofs.
+#       It can also verify properties of software and logical systems.
+#       Lean checks whether formal proofs satisfy their stated rules.
+#
+# WHY: Lake, Lean's project and build tool, generates build files
+#      and downloads dependencies that do not need to be committed.
+.lake/
+lake-packages/
+/docbuild/
 
-# === ADDITIONAL CUSTOM RULES ===
 
-# Retain executor smoke logs as research evidence.
-!validation/executor-smoke/results/**/*.log
+# ============================================================
+# === SECTION: CUSTOM GENERATED ARTIFACTS ===
+# ============================================================
 
-# === LOCAL PAPER DRAFTS ===
-# WHY: Local paper drafts are not part of the source code and should not be tracked.
+# === Generated files for supported repositories ===
 
-/2027_chainsec_purl_preservation_proposal.tex
-/2027_chainsec_purl_preservation_proposal.pdf
+# WHY: Generated analytics and guide-context artifacts should be rebuilt rather
+# than committed.
+# NOTE: These entries are harmless in repositories that do not generate them.
+docs/assets/data/view-analytics.json
+docs/assets/data/guide-context.json
+# marimo WASM export; built at deploy time, not committed
+docs/app/

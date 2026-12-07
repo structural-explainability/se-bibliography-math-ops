@@ -472,16 +472,16 @@ wheels = [
 
 [[package]]
 name = "se-bibliography"
-version = "0.2.0"
+version = "0.3.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "networkx" },
     { name = "plotly" },
     { name = "pybtex" },
 ]
-sdist = { url = "https://files.pythonhosted.org/packages/c8/32/c430902e8083070f1527c8177e32b1c383a90264d54f1e58c55aea3c783c/se_bibliography-0.2.0.tar.gz", hash = "sha256:3a40471bc7a8437a74c47fff49081d4bd6fc4781f1a4b3b28e775f88f6baaeef", size = 26474, upload-time = "2026-12-05T16:23:12.09Z" }
+sdist = { url = "https://files.pythonhosted.org/packages/fd/ff/7d19b94d4499e40aa07d29bb74b2e81d8fd1cfe877d6d8bf160414f81286/se_bibliography-0.3.0.tar.gz", hash = "sha256:ac5c14b1233d3e948c1d211c3bda87a8103595a57cc326569b228ba20086bcc8", size = 27451, upload-time = "2026-12-07T01:38:38.655Z" }
 wheels = [
-    { url = "https://files.pythonhosted.org/packages/81/f8/6a481738a3daae0572f7242d8f48931a556becfb44e692cc4ddcb56193ff/se_bibliography-0.2.0-py3-none-any.whl", hash = "sha256:b11d646e15658eeb97c1b211e3bc617bbe3a898d65d6757f4593cf69797f3e3c", size = 25856, upload-time = "2026-12-05T16:23:11.103Z" },
+    { url = "https://files.pythonhosted.org/packages/df/32/942cd534cea00e8465ac1c76efcb35436e7d17ce0c53d1b69b5566c6491b/se_bibliography-0.3.0-py3-none-any.whl", hash = "sha256:2bdb09657e76741ed90bb34ba8099273f78ac0689752e770f23f61023a3edb05", size = 26493, upload-time = "2026-12-07T01:38:37.687Z" },
 ]
 
 [[package]]
@@ -505,7 +505,7 @@ docs = [
 ]
 
 [package.metadata]
-requires-dist = [{ name = "se-bibliography", specifier = ">=0.2.0" }]
+requires-dist = [{ name = "se-bibliography", specifier = ">=0.3.0" }]
 
 [package.metadata.requires-dev]
 dev = [

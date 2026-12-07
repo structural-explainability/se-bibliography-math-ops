@@ -29,7 +29,7 @@ and this project adheres to **[Semantic Versioning](https://semver.org/spec/v2.0
   across five metadata dimensions.
 - Separate bibliography for community-contributed references.
 - Contribution guidelines and editorial review procedures.
-- Integration with se-bibliography v0.2.0 for independent analysis,
+- Integration with se-bibliography for independent analysis,
   visualization and machine-readable data generation.
 - Publication timelines, research area distributions, author analyses,
   keyword distributions and interactive relationship heatmaps.
@@ -64,7 +64,7 @@ Follow these steps exactly when creating a new release.
 
 ### One-Time GitHub Repo Creation (SHA-256)
 
-Init GitHub pilot repo using SHA-256 (rather than default SHA-1)
+Init GitHub repo using SHA-256 (rather than default SHA-1)
 and verify:
 
 ```pwsh
@@ -103,7 +103,10 @@ git rev-parse --show-object-format
 1.2. `CHANGELOG.md` - add section, move unreleased entries, update links
 1.3. `pyproject.toml` - update build system `fallback-version`
 
-Do not modify finalized scientific records as part of release preparation.
+NOTE: If **se-bibliography** gets updated, change its version in:
+
+- `pyproject.toml` - update se-bibiliography version
+- `SE_MANIFEST.toml` - update se-bibiliography version
 
 ### Task 2. Set Up and Validate
 
@@ -135,12 +138,6 @@ uvx --python 3.15 se-bibliography@latest networks --cross-prefix domain method
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```
 
-Preview:
-
-```shell
-uv run python -m zensical serve --open
-```
-
 Final validation and preparation for release.
 
 ```shell
@@ -149,6 +146,12 @@ uvx cffconvert --validate
 ./sit.ps1
 uv build
 uvx twine check dist/*
+```
+
+Optional preview:
+
+```shell
+uv run python -m zensical serve --open
 ```
 
 ### Task 3. Git Add-Commit-Push, Then Tag

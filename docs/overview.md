@@ -2,6 +2,43 @@
 
 # Bibliography Overview
 
+**41** references · **9** research areas · **73** keyword labels
+
+![References by research area](assets/images/references-summary-bar.svg)
+
+## Keyword Relationships
+
+Nodes represent supplied keyword labels. Links represent co-occurrence within references.
+
+<iframe
+  src="https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Freferences-summary-keywords-vosviewer.json&amp;simple_ui=true"
+  title="Keyword Relationships"
+  height="600"
+  loading="lazy"
+  allowfullscreen
+  style="width: 100%; border: 0;"
+></iframe>
+
+[Explore in VOSviewer Online](https://app.vosviewer.com/?json=https%3A%2F%2Fstructural-explainability.github.io%2Fse-bibliography-math-ops%2Fassets%2Fdata%2Freferences-summary-keywords-vosviewer.json)
+
+## Explore the Collection
+
+| Research area | Records |
+| --- | ---: |
+| [Mathematical Foundations and Abstraction](#section-8ce92174c7871a27) | 6 |
+| [Mathematical Reasoning, Proof Planning, Analogy and Transfer](#section-467c807d2eef2d14) | 5 |
+| [Automated Mathematical Discovery and Theory Formation](#section-e4da236b3c56020a) | 3 |
+| [Mathematical Knowledge Organization and Representation](#section-b8e19ba96b283cfd) | 4 |
+| [Fine-Grained Scholarly Knowledge, Citation and Provenance](#section-eb0b045d8fc9cd35) | 9 |
+| [Formal Mathematics and Proof Infrastructure](#section-da6f55e6931bd95a) | 3 |
+| [AI-Assisted Mathematics and Knowledge Reuse](#section-62f40c874a9eb9d2) | 3 |
+| [Case Study: The Alpoge--Claude Riemann Hypothesis Development](#section-f382822c768d6ee6) | 7 |
+| [Literature Exploration and Visualization](#section-db804172957cf74c) | 1 |
+| **Total records** | **41** |
+
+<details markdown="1">
+<summary>Corpus Measures and Completeness</summary>
+
 | Corpus measure | Value |
 | --- | ---: |
 | Records | 41 |
@@ -18,20 +55,7 @@
 | Missing authors and editors | 0 |
 | Missing keywords | 0 |
 
-![References by research area](assets/images/references-summary-bar.svg)
-
-| Research area | Records |
-| --- | ---: |
-| [Mathematical Foundations and Abstraction](#section-8ce92174c7871a27) | 6 |
-| [Mathematical Reasoning, Proof Planning, Analogy and Transfer](#section-467c807d2eef2d14) | 5 |
-| [Automated Mathematical Discovery and Theory Formation](#section-e4da236b3c56020a) | 3 |
-| [Mathematical Knowledge Organization and Representation](#section-b8e19ba96b283cfd) | 4 |
-| [Fine-Grained Scholarly Knowledge, Citation and Provenance](#section-eb0b045d8fc9cd35) | 9 |
-| [Formal Mathematics and Proof Infrastructure](#section-da6f55e6931bd95a) | 3 |
-| [AI-Assisted Mathematics and Knowledge Reuse](#section-62f40c874a9eb9d2) | 3 |
-| [Case Study: The Alpoge--Claude Riemann Hypothesis Development](#section-f382822c768d6ee6) | 7 |
-| [Literature Exploration and Visualization](#section-db804172957cf74c) | 1 |
-| **Total records** | **41** |
+</details>
 
 <a id="section-8ce92174c7871a27"></a>
 

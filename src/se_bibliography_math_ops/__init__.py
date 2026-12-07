@@ -1,1 +1,1 @@
-"""Structural Explainability cryptographic migration pilot."""
+"""SE Bibliography package."""

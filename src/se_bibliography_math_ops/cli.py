@@ -1,7 +1,7 @@
-"""Command-line interface for the research pilot."""
+"""Command-line interface."""
 
 
 def main() -> int:
-    """Display the pilot name."""
-    print("SE Pilot: Identity Preservation in Cryptographic Migration")
+    """Entry point."""
+    print("Command Line Interface")
     return 0
