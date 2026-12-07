@@ -164,7 +164,7 @@ uv run python -m zensical serve --open
 
 ```shell
 git add .
-git commit -m "Prep X.Y.Z"
+git commit -m "Prepare X.Y.Z"
 git push -u origin main
 ```
 
