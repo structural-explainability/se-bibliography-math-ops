@@ -61,6 +61,26 @@ features = [
     "navigation.top", # WHY: Add a back-to-top button.
 ]
 
+# SEE: https://zensical.org/docs/setup/colors/
+# WHY: A header toggle cycles light, dark and the device's own setting;
+# the first entry (follow the device) is the default.
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
+
 # ------------------------------------------------------------
 # Navigation
 # ------------------------------------------------------------

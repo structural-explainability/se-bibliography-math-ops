@@ -131,18 +131,18 @@ uvx gha-tools@latest autoupdate --version-strategy=specific --pin=all --write .g
 uvx zizmor@latest .github/ --fix
 ```
 
-Validate.
+Check before pushing: validate, build all views, verify relative links
+and embedded chart paths, and build the site.
 
 ```shell
-uvx --python 3.15 se-bibliography@latest validate
+uvx --python 3.15 se-bibliography@latest check --public-base-url https://structural-explainability.github.io/se-bibliography-math-ops/
 
-uvx --python 3.15 se-bibliography@latest build --public-base-url https://structural-explainability.github.io/se-bibliography-math-ops/
-
-# generate network views for every discovered keyword prefix and pair
-uvx --python 3.15 se-bibliography@latest networks --each-prefix
-
+# optional: networks limited to repeated co-occurrence
 uvx --python 3.15 se-bibliography@latest networks --min-cooccurrence 2
 ```
+
+No further edits.
+Run `./sit.ps1` last so it stages every change, including release metadata.
 
 Final validation and preparation for release.
 
